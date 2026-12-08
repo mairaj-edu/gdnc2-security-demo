@@ -24,7 +24,7 @@ source analyse_env/bin/activate
 
 # 2. Cloner / télécharger
 git clone <url-du-repo>
-cd pedago-security-demo
+cd gdnc2-security-demo
 
 # 3. Analyser
 bandit -r .
