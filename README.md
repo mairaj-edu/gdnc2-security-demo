@@ -13,7 +13,7 @@ Permet de pratiquer le workflow suivant :
 
 Ce package contient volontairement des **mauvais patterns** de sécurité (eval, exec, shell=True, pickle, yaml.load, MD5…) afin que Bandit produise des alertes.
 
-**Il ne contient aucun code malveillant réel.**
+**Il ne contient aucun code malveillant réel.** (Sont commentés à vrai dire!)
 
 ## Utilisation recommandée
 
